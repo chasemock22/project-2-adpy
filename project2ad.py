@@ -1,0 +1,18 @@
+my_tuple=()
+print(my_tuple)
+my_tuple=(1,2,3)
+print(my_tuple)
+list1=[1,2,3]
+print(list1)
+my_tuple=(1,2,3)
+print(my_tuple[0])
+my_tuple=tuple(list1)
+print(my_tuple)
+list2=[4,5,6]
+print(list2)
+my_tuple=tuple(list2)
+print(my_tuple)
+print(list1 + list2)
+print(my_tuple + tuple(list1))
+print(my_tuple + tuple(list2))
+print(my_tuple*2)
